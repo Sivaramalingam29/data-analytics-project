@@ -16,5 +16,5 @@ This project demonstrates basic data analysis using Excel and Python.
 ## Outcome
 Identified key insights from datasets and created simple reports to support decision-making.
 
-## Author
+## Author Name
 Sivaramalingam B
